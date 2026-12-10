@@ -7,6 +7,7 @@ import wordcrate3 from '../assets/Wordcrate3.jpg'
 import wordcrate4 from '../assets/Wordcrate4.jpg'
 import wordcrate5 from '../assets/Wordcrate5.jpg'
 import getALawyer from '../assets/getalawyer.jpg'
+import sternerHealth from '../assets/sternerhealth.jpg'
 import treeTogether from '../assets/treetogether.jpg'
 
 export type StoreLink = { label: string; href: string }
@@ -117,6 +118,18 @@ export const clientWork: ClientProject[] = [
     description: [
       'People describe their legal matter once and are connected with trusted firms who can help. Firms receive a summary by email and follow up directly.',
       'Built from the first conversation with the client through to launch: requirements, design, the matching flow, firm onboarding, and email delivery.',
+    ],
+  },
+  {
+    slug: 'sternerhealth',
+    name: 'Sterner Health',
+    client: 'Sterner Health',
+    tagline: 'A one-page site for an independent occupational medicine practice.',
+    builtWith: 'Astro and plain CSS, hosted on Vercel',
+    cover: { src: sternerHealth, alt: 'Sterner Health homepage: the woodcut S monogram above an illustrated harbour city at dusk' },
+    link: { label: 'Visit sternerhealth.com', href: 'https://sternerhealth.com' },
+    description: [
+      'A single page explaining occupational medicine, with contact details for questions and referrals.',
     ],
   },
 ]
